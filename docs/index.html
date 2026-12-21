@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Phillip Ollison · Interactive graphics</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090e1d;color:#eff4ff;font:16px system-ui}main{max-width:1160px;margin:auto;padding:3vh 4vw}header,footer,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer{justify-content:space-between}a,button{color:inherit;font:600 14px system-ui;text-decoration:none;padding:10px 14px;background:#1d2941;border:0;border-radius:9px;cursor:pointer}a:hover,button:hover,.active{background:#71e5cf;color:#062024}h1{font-size:clamp(24px,4vw,40px);letter-spacing:-.04em;margin:3vh 0 2vh}canvas{display:block;width:100%;aspect-ratio:3/2;max-height:68vh;object-fit:contain;border-radius:16px;background:#0a0f24;touch-action:none}footer{margin-top:16px;color:#b9c6df;font-size:14px}strong{letter-spacing:.04em}#stage{overflow:hidden;border-radius:16px}body.scene canvas{object-fit:fill;height:min(65vh,62vw);min-height:320px;cursor:grab}
+</style>
+<main><header><strong>Phillip Ollison</strong><nav><a href="?workstation">3D workstation</a><a href="?butterfly">Butterfly Break</a></nav></header>
+<h1></h1><div id="stage"><canvas width="960" height="640"></canvas></div><footer><span id="hint"></span><nav><button id="pause">Pause</button><button id="reset">Restart</button><a href="https://github.com/phillipollison/CS-330">GitHub ↗</a></nav></footer></main>
+<script>
+const sceneMode=location.search!=='?butterfly';
+document.querySelectorAll('a')[sceneMode?0:1].className='active';
+document.querySelector('h1').textContent=sceneMode?'A workstation at night':'Butterfly Break';
+document.body.className=sceneMode?'scene':'';
+document.querySelector('#hint').textContent=sceneMode?'Drag to orbit · Scroll or pinch to zoom · Right-drag to pan':'Dots show remaining hits · Space to pause · R to restart';
+const script=document.createElement('script');script.src=sceneMode?'room.js':'balls.js';document.body.append(script)
+</script></html>

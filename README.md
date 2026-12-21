@@ -1,4 +1,13 @@
-# CS 330 | A workstation at night
+# CS 330 · Interactive graphics
+
+| 3D workstation | Butterfly Break |
+|:---:|:---:|
+| [![Explore in 3D](https://raw.githubusercontent.com/phillipollison/CS-330/main/docs/workstation.png)](https://phillipollison.github.io/CS-330/?workstation) | [![Run animation](https://raw.githubusercontent.com/phillipollison/CS-330/main/docs/butterfly.png)](https://phillipollison.github.io/CS-330/?butterfly) |
+| [![Explore in 3D](https://raw.githubusercontent.com/phillipollison/CS-330/main/docs/workstation.svg)](https://phillipollison.github.io/CS-330/?workstation) | [![Run animation](https://raw.githubusercontent.com/phillipollison/CS-330/main/docs/butterfly.svg)](https://phillipollison.github.io/CS-330/?butterfly) |
+
+These browser adaptations run without installation. The original C++ projects and design notes are linked below.
+
+## A workstation at night
 
 I built a 3D version of the desk where I study and write code. The scene uses C++ and OpenGL. A warm desk lamp and a cool laptop screen light the workspace, and the viewer can move around the room to inspect the objects.
 
