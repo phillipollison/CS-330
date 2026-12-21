@@ -22,3 +22,12 @@ The lamp taught me to check my assumptions when something looked off. I checked 
 In future courses, I can use small visual experiments to check my understanding of the math. Switching between perspective and orthographic views while keeping the camera still helped me see exactly how projection changes the apparent size of distant objects. I can use that same approach to test one variable at a time in a simulation.
 
 Professionally, I want to build software that helps people interpret information. If I were building an analytics dashboard, I would use the same judgment I used when lighting the desk. I would decide which comparison matters most, use contrast to bring it forward, and check that the supporting details are still easy to read.
+
+## Butterfly Break | 2D collision animation
+
+Ten circles launch at random angles and bounce around a butterfly made of colored bricks. Each dot on a brick represents one remaining hit. When two circles collide, they exchange velocity along the line of impact and both change color.
+
+- [Download the Visual Studio project, C++ source, and Windows executable](Butterfly-Break/8-2_Assignment.zip)
+- [Read the animation design explanation](Butterfly-Break/Butterfly%20Break.docx)
+
+Extract the ZIP and open `8-2_Assignment/Release/Butterfly.exe` on Windows. Press **Space** to pause or resume, **R** to restart, or **Esc** to exit.
