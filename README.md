@@ -7,6 +7,8 @@
 
 These browser adaptations run without installation. The original C++ projects and design notes are linked below.
 
+**Technical review:** [Engineering notes and source map](docs/ENGINEERING_NOTES.md) · [Browser implementation](docs/index.html). The interactive web adaptations are distinct from the original native C++/OpenGL projects.
+
 ## A workstation at night
 
 I built a 3D version of the desk where I study and write code. The scene uses C++ and OpenGL. A warm desk lamp and a cool laptop screen light the workspace, and the viewer can move around the room to inspect the objects.
